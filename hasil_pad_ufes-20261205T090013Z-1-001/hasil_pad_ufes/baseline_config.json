@@ -1,0 +1,28 @@
+{
+  "model": "mobilenet_v3_small",
+  "pretrained": "ImageNet",
+  "training": "classifier only; frozen backbone",
+  "labels": [
+    "ACK",
+    "BCC",
+    "MEL",
+    "NEV",
+    "SCC",
+    "SEK"
+  ],
+  "seed": 42,
+  "image_size": 224,
+  "batch_size": 16,
+  "learning_rate": 0.001,
+  "max_epochs": 15,
+  "patience": 4,
+  "class_weights": [
+    0.5162601470947266,
+    0.464737206697464,
+    7.761111259460449,
+    1.5419425964355469,
+    1.9402778148651123,
+    1.6168981790542603
+  ],
+  "torch_version": "2.14.1+cu130"
+}

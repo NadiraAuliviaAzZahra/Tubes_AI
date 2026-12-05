@@ -1,0 +1,8 @@
+{
+  "best_epoch": 13,
+  "validation_macro_f1": 0.5840046750468123,
+  "test_samples": 460,
+  "test_accuracy": 0.6130434782608696,
+  "test_balanced_accuracy": 0.5405835943769469,
+  "test_macro_f1": 0.5634427369885537
+}
